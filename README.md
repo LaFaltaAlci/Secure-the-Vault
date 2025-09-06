@@ -18,7 +18,6 @@ In `index.js`, write JavaScript according to the following steps. Make sure the 
 4. Create another variable named `code3` with a value of `39`. The `39` should be calculated using at least one modulo operator.
 5. Initialize a variable named `message` to have the value `"The vault has been secured. The combination is:`.
 6. Initialize a variable named `codeA` to have the value `"10-40-39"`. This value must be calculated by concatenating the variables `code1`, `code2`, and `code3`.
-7. Initialize a variable named `codeB` to have the value `"10-40-39"`. The value must be a single [template literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) that uses the variables `code1`, `code2`, and `code3`.
 8. Use `console.log` to print `message`, `codeA`, and `codeB` to the browser console.
 
 ## Submission
